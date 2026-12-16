@@ -385,16 +385,6 @@ const CONFIG = {
       featured: true,
     },
     {
-      title: 'Jorly API',
-      description:
-        'FastAPI backend for the Jorly travel platform: flight, hotel and car search and booking through Sabre, Paystack and Flutterwave payments, group travel, JWT auth, Celery jobs and Redis-backed search sessions.',
-      category: 'Backend',
-      tags: ['FastAPI', 'PostgreSQL', 'Redis', 'Celery'],
-      link: 'https://dev.flyjorly.com',
-      image: '/apps/jorly-1.jpg',
-      status: 'In development',
-    },
-    {
       title: 'OxyTrack',
       description:
         'Oxygen cylinder inventory and facility management app for HealthPort Africa: full cylinder lifecycle tracking, QR and NFC identification, role-based facility modules, and audit workflows.',
@@ -465,22 +455,6 @@ const CONFIG = {
   ] as Project[],
 
   experiences: [
-    {
-      company: 'Jorly',
-      companyLink: 'https://dev.flyjorly.com',
-      location: 'Canada (Remote)',
-      roles: [
-        {
-          title: 'Backend Engineer (Contract)',
-          from: 'May 2026',
-          to: 'Present',
-        },
-      ],
-      highlights: [
-        'Building the Jorly travel-booking platform (flights, hotels, car rentals): a FastAPI backend, currently in development. Focused on the Nigerian market, with domestic and international flights all routed through Sabre.',
-        'Backend: Sabre-backed search and booking behind swappable provider adapters, Paystack and Flutterwave payments, group travel, JWT auth, and Celery background jobs on PostgreSQL and Redis.',
-      ],
-    },
     {
       company: 'Jodna Technologies',
       companyLink: 'https://jodnatechnologies.com',
