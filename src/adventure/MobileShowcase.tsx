@@ -26,7 +26,6 @@ function Phone({ app }: { app: App }) {
       className="tilt mx-auto w-[240px] rounded-[2.6rem] sm:w-[260px]"
     >
       <div className="relative rounded-[2.6rem] border border-white/25 bg-[#0b120d] p-3 shadow-[0_30px_80px_rgba(0,0,0,0.55),inset_0_0_0_2px_rgba(255,255,255,0.06)]">
-        <div className="absolute left-1/2 top-5 z-20 h-6 w-24 -translate-x-1/2 rounded-full bg-black" />
         <div className="relative aspect-[460/996] overflow-hidden rounded-[2rem] bg-black">
           {app.screenshots.map((src, i) => (
             <img
