@@ -29,6 +29,9 @@ export interface Project {
   /** Optional preview image. GitHub repos get their social card automatically; live sites get a screenshot. */
   image?: string;
   featured?: boolean;
+  /** Store buttons shown on the card. `link` stays the website. */
+  appStore?: string;
+  playStore?: string;
   /** Shown as a badge on the card, e.g. for work that is not yet released. */
   status?: string;
 }
@@ -356,21 +359,16 @@ const CONFIG = {
 
   projects: [
     {
-      title: 'Vaultify',
-      description:
-        'Smart estate management app: pay dues, generate visitor access codes, send emergency alerts, top up wallets and pay bills via Paystack, and chat with estate security.',
-      category: 'Mobile',
-      tags: ['Flutter', 'GetX', 'Socket.IO', 'Paystack'],
-      link: 'https://vaultify.africa',
-      featured: true,
-    },
-    {
       title: 'Sucex Marketplace',
       description:
         'Hyper-local shopping app for iOS, Android, and web: real-time inventory from neighborhood supermarkets, pharmacies, and vendors, per-branch catalogs, wallet and loyalty, coupons, in-app chat, and live order tracking on a map.',
       category: 'Mobile',
       tags: ['Flutter', 'Provider', 'Google Maps', 'FCM'],
-      link: 'https://apps.apple.com/us/app/sucex-marketplace/id6844762053',
+      link: 'https://sucexmarket.com',
+      image: '/apps/sucex-customer-banner.jpg',
+      appStore: 'https://apps.apple.com/us/app/sucex-marketplace/id6844762053',
+      playStore:
+        'https://play.google.com/store/apps/details?id=com.sucexmarket.app',
     },
     {
       title: 'Sucex Delivery: Rider App',
@@ -378,7 +376,25 @@ const CONFIG = {
         'Companion app for couriers on bikes, cars, and vans: instant dispatch of delivery requests, live GPS tracking and route guidance, earnings wallet, in-app chat, and online payment collection.',
       category: 'Mobile',
       tags: ['Flutter', 'Provider', 'Google Maps', 'FCM'],
-      link: 'https://apps.apple.com/us/app/sucex-delivery-rider-app/id6844771228',
+      link: 'https://sucexmarket.com',
+      image: '/apps/sucex-rider-banner.jpg',
+      appStore:
+        'https://apps.apple.com/us/app/sucex-delivery-rider-app/id6844771228',
+      playStore:
+        'https://play.google.com/store/apps/details?id=com.sucexmarket.delivery',
+    },
+    {
+      title: 'Vaultify',
+      description:
+        'Smart estate management app: pay dues, generate visitor access codes, send emergency alerts, top up wallets and pay bills via Paystack, and chat with estate security.',
+      category: 'Mobile',
+      tags: ['Flutter', 'GetX', 'Socket.IO', 'Paystack'],
+      link: 'https://vaultify.africa',
+      appStore:
+        'https://apps.apple.com/ng/app/vaultify-estate-app/id6751677794',
+      playStore:
+        'https://play.google.com/store/apps/details?id=africa.vaultify.app',
+      featured: true,
     },
     {
       title: 'Tywn (formerly TrackWeNg)',
@@ -387,6 +403,9 @@ const CONFIG = {
       category: 'Mobile',
       tags: ['Flutter', 'Socket.IO', 'Google Maps', 'FCM'],
       link: 'https://home.twynapp.org/',
+      appStore:
+        'https://apps.apple.com/ng/app/tywn-formerly-trackweng/id6741412135',
+      playStore: 'https://play.google.com/store/apps/details?id=com.wetrack.ng',
       featured: true,
     },
     {
@@ -608,6 +627,55 @@ const CONFIG = {
   /** Phone showcase on the Adventure page, in display order. */
   mobileApps: [
     {
+      name: 'Sucex Marketplace',
+      tagline: 'Hyper-local shopping and doorstep delivery',
+      icon: '/apps/sucex-market-icon.jpg',
+      screenshots: [
+        '/apps/sucex-market-1.jpg',
+        '/apps/sucex-market-2.jpg',
+        '/apps/sucex-market-3.jpg',
+        '/apps/sucex-market-4.jpg',
+        '/apps/sucex-market-5.jpg',
+        '/apps/sucex-market-6.jpg',
+        '/apps/sucex-market-7.jpg',
+        '/apps/sucex-market-8.jpg',
+      ],
+      highlights: [
+        'Per-branch catalog with real-time inventory from local supermarkets, pharmacies, and vendors',
+        'Cart and checkout, wallet and loyalty, coupons, and in-app chat',
+        'Live order tracking on Google Maps',
+        'Google, Apple, and Facebook sign-in; Arabic, Bengali, and English',
+      ],
+      stack: ['Flutter', 'Provider', 'Google Maps', 'FCM', 'Drift'],
+      appStore: 'https://apps.apple.com/us/app/sucex-marketplace/id6844762053',
+      playStore:
+        'https://play.google.com/store/apps/details?id=com.sucexmarket.app',
+      website: 'https://sucexmarket.com',
+    },
+    {
+      name: 'Sucex Delivery',
+      tagline: 'Rider app for couriers and fleets',
+      icon: '/apps/sucex-market-icon.jpg',
+      screenshots: [
+        '/apps/sucex-delivery-1.jpg',
+        '/apps/sucex-delivery-2.jpg',
+        '/apps/sucex-delivery-3.jpg',
+        '/apps/sucex-delivery-4.jpg',
+      ],
+      highlights: [
+        'Instant dispatch of delivery requests to bikes, cars, and vans',
+        'Background GPS tracking with a foreground service',
+        'Earnings wallet and delivery history',
+        'Online payment collection by payment link; chat with customers',
+      ],
+      stack: ['Flutter', 'Provider', 'Google Maps', 'Geolocator', 'FCM'],
+      appStore:
+        'https://apps.apple.com/us/app/sucex-delivery-rider-app/id6844771228',
+      playStore:
+        'https://play.google.com/store/apps/details?id=com.sucexmarket.delivery',
+      website: 'https://sucexmarket.com',
+    },
+    {
       name: 'Vaultify',
       tagline: 'Smart estate management',
       icon: '/apps/vaultify-1.jpg',
@@ -626,6 +694,8 @@ const CONFIG = {
       stack: ['Flutter', 'GetX', 'Socket.IO', 'Paystack', 'FCM'],
       appStore:
         'https://apps.apple.com/ng/app/vaultify-estate-app/id6751677794',
+      playStore:
+        'https://play.google.com/store/apps/details?id=africa.vaultify.app',
       website: 'https://vaultify.africa',
     },
     {
@@ -646,7 +716,7 @@ const CONFIG = {
       ],
       stack: ['Flutter', 'Socket.IO', 'Google Maps', 'FCM'],
       appStore:
-        'https://apps.apple.com/us/app/tywn-formerly-trackweng/id6741412135',
+        'https://apps.apple.com/ng/app/tywn-formerly-trackweng/id6741412135',
       playStore: 'https://play.google.com/store/apps/details?id=com.wetrack.ng',
       website: 'https://home.twynapp.org/',
     },

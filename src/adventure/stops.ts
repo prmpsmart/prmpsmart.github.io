@@ -9,9 +9,9 @@ export const STOPS = [
     kicker: 'Mobile apps',
     kickerEs: 'Apps móviles',
     intro:
-      'Three Flutter apps in production on the App Store. Pick one and tilt the phone with your cursor.',
+      'Five Flutter apps in production on the App Store. Pick one and tilt the phone with your cursor.',
     introEs:
-      'Tres apps Flutter en producción en la App Store. Elige una e inclina el teléfono con el cursor.',
+      'Cinco apps Flutter en producción en la App Store. Elige una e inclina el teléfono con el cursor.',
   },
   {
     id: 'desktop',
