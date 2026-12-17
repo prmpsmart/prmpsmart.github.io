@@ -403,6 +403,7 @@ const CONFIG = {
       category: 'Mobile',
       tags: ['Flutter', 'Socket.IO', 'Google Maps', 'FCM'],
       link: 'https://home.twynapp.org/',
+      image: '/apps/tywn-banner.jpg',
       appStore:
         'https://apps.apple.com/ng/app/tywn-formerly-trackweng/id6741412135',
       playStore: 'https://play.google.com/store/apps/details?id=com.wetrack.ng',
@@ -434,6 +435,7 @@ const CONFIG = {
       category: 'Mobile',
       tags: ['Flutter', 'Socket.IO', 'FCM', 'QR'],
       link: 'https://sentinelsoftware.live',
+      image: '/apps/sentinel-banner.jpg',
     },
     {
       title: 'PDF Webpage',

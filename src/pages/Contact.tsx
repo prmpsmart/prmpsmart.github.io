@@ -6,8 +6,8 @@ import {
   FiGithub,
   FiLinkedin,
   FiMail,
-  FiPhone,
 } from 'react-icons/fi';
+import { FaWhatsapp } from 'react-icons/fa';
 import CONFIG from '../../portfolio.config';
 import { Link } from '../router';
 import { photo } from '../lib';
@@ -103,8 +103,13 @@ export default function Contact() {
               <a href={`mailto:${social.email}`} className="chip">
                 <FiMail /> {social.email}
               </a>
-              <a href={`tel:${social.phone}`} className="chip">
-                <FiPhone /> {social.phone}
+              <a
+                href={`https://wa.me/${social.phone.replace(/\D/g, '')}`}
+                target="_blank"
+                rel="noreferrer"
+                className="chip"
+              >
+                <FaWhatsapp /> {social.phone}
               </a>
               <a
                 href={social.linkedin}
