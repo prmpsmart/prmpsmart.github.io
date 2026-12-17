@@ -365,6 +365,22 @@ const CONFIG = {
       featured: true,
     },
     {
+      title: 'Sucex Marketplace',
+      description:
+        'Hyper-local shopping app for iOS, Android, and web: real-time inventory from neighborhood supermarkets, pharmacies, and vendors, per-branch catalogs, wallet and loyalty, coupons, in-app chat, and live order tracking on a map.',
+      category: 'Mobile',
+      tags: ['Flutter', 'Provider', 'Google Maps', 'FCM'],
+      link: 'https://apps.apple.com/us/app/sucex-marketplace/id6844762053',
+    },
+    {
+      title: 'Sucex Delivery: Rider App',
+      description:
+        'Companion app for couriers on bikes, cars, and vans: instant dispatch of delivery requests, live GPS tracking and route guidance, earnings wallet, in-app chat, and online payment collection.',
+      category: 'Mobile',
+      tags: ['Flutter', 'Provider', 'Google Maps', 'FCM'],
+      link: 'https://apps.apple.com/us/app/sucex-delivery-rider-app/id6844771228',
+    },
+    {
       title: 'Tywn (formerly TrackWeNg)',
       description:
         'Real-time safety and location-sharing app: live location with trusted contacts, group "Cliques" chat, one-tap emergency alerts, background geolocation, and a home-screen widget.',
@@ -455,6 +471,24 @@ const CONFIG = {
   ] as Project[],
 
   experiences: [
+    {
+      company: 'Sucex Marketplace',
+      companyLink: 'https://sucexmarket.com',
+      location: 'Port Harcourt, Nigeria (Remote)',
+      roles: [
+        {
+          title: 'Mobile Engineer (Contract)',
+          from: 'Nov 2026',
+          to: 'Present',
+        },
+      ],
+      highlights: [
+        'Sole mobile developer of two live Flutter apps for a hyper-local e-commerce and last-mile delivery platform, on iOS and Android: Sucex Marketplace (customer) and Sucex Delivery: Rider App.',
+        'Sucex Marketplace: customised and maintain the customer app (also shipped as a web app): per-branch catalog, cart and checkout, wallet and loyalty, coupons, chat, live order tracking on Google Maps, Google/Apple/Facebook sign-in, push notifications, and Arabic, Bengali, and English localization.',
+        'Sucex Delivery: Rider App: customised and maintain the courier app: dispatch of delivery requests, background GPS tracking with a foreground service, earnings wallet, chat, online payment collection via payment link, and Arabic and English localization.',
+        'Handle store deployment for both apps and write backend requirement and review reports for the API team.',
+      ],
+    },
     {
       company: 'Jodna Technologies',
       companyLink: 'https://jodnatechnologies.com',
