@@ -14,21 +14,21 @@ const RINGS = [
     radius: 2.4,
     rotation: [Math.PI / 2.2, 0.2, 0],
     position: [0, -0.2, 0],
-    color: '138, 106, 47',
+    color: '217, 72, 15',
     opacity: 0.35,
   },
   {
     radius: 3.1,
     rotation: [Math.PI / 2.5, -0.3, 0.4],
     position: [0, 0.3, -0.4],
-    color: '205, 185, 143',
+    color: '224, 185, 160',
     opacity: 0.22,
   },
   {
     radius: 1.7,
     rotation: [1.1, 0.5, -0.2],
     position: [0.4, 0, 0.2],
-    color: '239, 227, 204',
+    color: '255, 241, 230',
     opacity: 0.14,
   },
 ];
@@ -61,7 +61,7 @@ function createNodes() {
     base[i * 3 + 2] = r * Math.cos(phi);
     const c = Math.random();
     colors.push(
-      `${Math.round((0.85 + 0.12 * c) * 255)}, ${Math.round((0.62 + 0.2 * c) * 255)}, ${Math.round((0.25 + 0.15 * c) * 255)}`,
+      `${Math.round((0.95 + 0.05 * c) * 255)}, ${Math.round((0.3 + 0.4 * c) * 255)}, ${Math.round((0.04 + 0.08 * c) * 255)}`,
     );
   }
   return { base, colors };
@@ -178,7 +178,7 @@ export default function NetworkBackground() {
         ctx.stroke();
       }
 
-      ctx.strokeStyle = 'rgba(205, 185, 143, 0.4)';
+      ctx.strokeStyle = 'rgba(224, 185, 160, 0.4)';
       ctx.beginPath();
       let links = 0;
       outer: for (let i = 0; i < COUNT; i++) {
@@ -201,7 +201,7 @@ export default function NetworkBackground() {
         const p = projected[i];
         if (!p.visible) continue;
         const halo = 0.18 * p.pointScale;
-        ctx.fillStyle = 'rgba(205, 185, 143, 0.16)';
+        ctx.fillStyle = 'rgba(224, 185, 160, 0.16)';
         ctx.fillRect(p.x - halo / 2, p.y - halo / 2, halo, halo);
         const size = 0.08 * p.pointScale;
         ctx.fillStyle = `rgba(${colors[i]}, 0.78)`;

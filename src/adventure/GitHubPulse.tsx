@@ -10,14 +10,14 @@ interface Day {
   level: 0 | 1 | 2 | 3 | 4;
 }
 
-const LEVELS = ['#cdb98f1f', '#8a6a2f99', '#8a6a2f', '#cdb98f', '#f5b83d'];
+const LEVELS = ['#e0b9a01f', '#d9480f99', '#d9480f', '#e0b9a0', '#ffb000'];
 const LANG_COLORS = [
-  '#f5b83d',
-  '#cdb98f',
-  '#8a6a2f',
-  '#efe3cc',
-  '#5a4520',
-  '#b09a62',
+  '#ffb000',
+  '#e0b9a0',
+  '#d9480f',
+  '#fff1e6',
+  '#7a2a0c',
+  '#ff8a4c',
 ];
 
 function useContributions() {
@@ -112,7 +112,7 @@ export default function GitHubPulse() {
                       onMouseLeave={() => setHover(null)}
                       className="h-[11px] w-[11px] rounded-[3px] transition-transform hover:scale-150"
                       style={{
-                        background: d ? LEVELS[d.level] : '#cdb98f0a',
+                        background: d ? LEVELS[d.level] : '#e0b9a00a',
                       }}
                     />
                   );

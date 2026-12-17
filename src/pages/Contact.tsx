@@ -48,7 +48,7 @@ const STEPS = [
 ] as const;
 
 const input =
-  'w-full rounded-xl border border-[#cdb98f40] bg-black/25 px-4 py-3 text-sm text-amber-50 placeholder:text-amber-100/40 outline-none transition focus:border-forest-muted';
+  'w-full rounded-xl border border-[#e0b9a040] bg-black/25 px-4 py-3 text-sm text-orange-50 placeholder:text-orange-100/40 outline-none transition focus:border-forest-muted';
 
 export default function Contact() {
   const { profile, social } = CONFIG;
@@ -71,29 +71,29 @@ export default function Contact() {
 
   return (
     <div className="relative w-full max-w-full overflow-x-hidden px-4 pb-20 pt-4 md:px-10">
-      <section className="relative mb-12 overflow-hidden rounded-3xl border border-amber-500/20">
+      <section className="relative mb-12 overflow-hidden rounded-3xl border border-orange-500/20">
         <div className="absolute inset-0">
           <img
             src={photo}
             alt=""
-            className="h-full w-full object-cover object-center opacity-50"
+            className="photo-ember h-full w-full object-cover object-center opacity-50"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#070503] via-forest-bg/90 to-forest-bg/55" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#030201] via-forest-bg/90 to-forest-bg/55" />
           <div className="absolute inset-0 bg-gradient-to-t from-forest-bg via-transparent to-forest-bg/40" />
         </div>
 
         <div className="relative grid gap-8 p-4 md:grid-cols-[1fr_1.15fr] md:gap-10 md:p-6 lg:p-8">
           <div className="order-2 flex flex-col justify-center md:order-1">
-            <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.22em] text-amber-200/70">
+            <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.22em] text-orange-200/70">
               {t('Contact', 'Contacto')} · {profile.name}
             </p>
-            <h1 className="font-display text-4xl font-semibold leading-[1.05] tracking-tight text-amber-50 md:text-5xl">
+            <h1 className="font-display text-4xl font-semibold leading-[1.05] tracking-tight text-orange-50 md:text-5xl">
               {t(
                 'Send a message. Tell me what you need.',
                 'Envíame un mensaje. Cuéntame qué necesitas.',
               )}
             </h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-amber-100/75 md:text-lg">
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-orange-100/75 md:text-lg">
               {t(
                 'Hiring, a product build, or a collaboration. Use the form and it opens an email draft addressed to me, ready to send.',
                 'Contratación, un producto o una colaboración. Usa el formulario y se abrirá un borrador de correo dirigido a mí, listo para enviar.',
@@ -129,7 +129,7 @@ export default function Contact() {
               </a>
               <Link
                 href="/portfolio"
-                className="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2.5 text-sm text-amber-200/80 transition hover:text-amber-100"
+                className="inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2.5 text-sm text-orange-200/80 transition hover:text-orange-100"
               >
                 {t('Portfolio →', 'Portafolio →')}
               </Link>
@@ -138,13 +138,13 @@ export default function Contact() {
 
           <aside className="glass order-1 flex flex-col rounded-2xl p-5 md:order-2 md:p-6">
             <div className="mb-4">
-              <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-amber-200/60">
+              <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-orange-200/60">
                 {t('Message', 'Mensaje')}
               </p>
-              <h2 className="mt-1 font-display text-xl font-semibold text-amber-50 md:text-2xl">
+              <h2 className="mt-1 font-display text-xl font-semibold text-orange-50 md:text-2xl">
                 {t('Start here', 'Empieza aquí')}
               </h2>
-              <p className="mt-1 text-sm text-amber-100/65">
+              <p className="mt-1 text-sm text-orange-100/65">
                 {t(
                   "Pick why you're writing, then add your details and note.",
                   'Elige el motivo, luego añade tus datos y tu nota.',
@@ -157,7 +157,7 @@ export default function Contact() {
                 <div key={s[0]} className="flex flex-1 flex-col gap-1.5">
                   <div
                     className={`h-1 rounded-full transition-colors ${
-                      i <= step ? 'bg-forest-muted' : 'bg-[#cdb98f30]'
+                      i <= step ? 'bg-forest-muted' : 'bg-[#e0b9a030]'
                     }`}
                   />
                   <span className="font-mono text-[9px] uppercase tracking-wider text-forest-muted/80">
@@ -170,7 +170,7 @@ export default function Contact() {
             <div className="min-h-[18rem] flex-1">
               {step === 0 && (
                 <div className="flex flex-col gap-3">
-                  <p className="text-sm font-medium text-amber-50">
+                  <p className="text-sm font-medium text-orange-50">
                     {t('What is this about?', '¿De qué se trata?')}
                   </p>
                   <div className="grid gap-2 sm:grid-cols-2">
@@ -182,10 +182,10 @@ export default function Contact() {
                           setIntent(it.title);
                           setStep(1);
                         }}
-                        className={`rounded-xl border p-3 text-left transition hover:border-forest-muted hover:bg-[#cdb98f18] ${
+                        className={`rounded-xl border p-3 text-left transition hover:border-forest-muted hover:bg-[#e0b9a018] ${
                           intent === it.title
-                            ? 'border-forest-muted bg-[#cdb98f18]'
-                            : 'border-[#cdb98f40] bg-black/25'
+                            ? 'border-forest-muted bg-[#e0b9a018]'
+                            : 'border-[#e0b9a040] bg-black/25'
                         }`}
                       >
                         <p className="text-sm font-semibold text-forest-text">
@@ -208,7 +208,7 @@ export default function Contact() {
                     setStep(2);
                   }}
                 >
-                  <p className="text-sm font-medium text-amber-50">
+                  <p className="text-sm font-medium text-orange-50">
                     {t("Who's writing?", '¿Quién escribe?')}
                   </p>
                   <input
@@ -255,7 +255,7 @@ export default function Contact() {
                     send();
                   }}
                 >
-                  <p className="text-sm font-medium text-amber-50">
+                  <p className="text-sm font-medium text-orange-50">
                     {t('Your note', 'Tu nota')}{' '}
                     <span className="text-forest-muted">
                       ·{' '}
@@ -297,10 +297,10 @@ export default function Contact() {
                   <span className="flex h-14 w-14 items-center justify-center rounded-full bg-forest-muted text-forest-bg">
                     <FiCheck size={26} />
                   </span>
-                  <h3 className="font-display text-xl font-semibold text-amber-50">
+                  <h3 className="font-display text-xl font-semibold text-orange-50">
                     {t('Your draft is ready', 'Tu borrador está listo')}
                   </h3>
-                  <p className="max-w-sm text-sm text-amber-100/70">
+                  <p className="max-w-sm text-sm text-orange-100/70">
                     {t(
                       'Your email app should have opened with the message filled in. Hit send there. If nothing opened, write to',
                       'Tu app de correo debería haberse abierto con el mensaje listo. Envíalo desde ahí. Si no se abrió nada, escribe a',

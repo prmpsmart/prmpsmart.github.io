@@ -25,7 +25,7 @@ function Phone({ app }: { app: App }) {
       ref={tilt}
       className="tilt mx-auto w-[240px] rounded-[2.6rem] sm:w-[260px]"
     >
-      <div className="relative rounded-[2.6rem] border border-white/25 bg-[#0a0805] p-3 shadow-[0_30px_80px_rgba(0,0,0,0.55),inset_0_0_0_2px_rgba(255,255,255,0.06)]">
+      <div className="relative rounded-[2.6rem] border border-white/25 bg-[#080403] p-3 shadow-[0_30px_80px_rgba(0,0,0,0.55),inset_0_0_0_2px_rgba(255,255,255,0.06)]">
         <div className="relative aspect-[460/996] overflow-hidden rounded-[2rem] bg-black">
           {app.screenshots.map((src, i) => (
             <img
@@ -74,7 +74,7 @@ export default function MobileShowcase() {
               onClick={() => setActive(i)}
               className={`flex items-center gap-2 rounded-full py-1.5 pl-1.5 pr-4 text-sm transition ${
                 i === active
-                  ? 'bg-forest-muted text-forest-bg'
+                  ? 'bg-forest-warm text-black'
                   : 'glass text-forest-text hover:bg-[var(--glass-strong)]'
               }`}
             >
@@ -103,7 +103,7 @@ export default function MobileShowcase() {
             {app.stack.map((s) => (
               <span
                 key={s}
-                className="rounded-full border border-[#cdb98f40] px-2.5 py-0.5 text-[11px] text-forest-muted"
+                className="rounded-full border border-[#e0b9a040] px-2.5 py-0.5 text-[11px] text-forest-muted"
               >
                 {s}
               </span>

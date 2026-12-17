@@ -37,7 +37,7 @@ function ShortcutsStop() {
         {[isMac ? '⌘' : 'Ctrl', 'K'].map((k) => (
           <span
             key={k}
-            className="flex h-24 min-w-24 items-center justify-center rounded-2xl border border-white/25 bg-gradient-to-b from-white/15 to-white/5 px-5 font-display text-4xl font-semibold text-forest-text shadow-[0_8px_0_#080604,0_14px_30px_rgba(0,0,0,0.4)] transition group-hover:translate-y-1 group-hover:shadow-[0_4px_0_#080604,0_8px_20px_rgba(0,0,0,0.4)] group-active:translate-y-2 group-active:shadow-none"
+            className="flex h-24 min-w-24 items-center justify-center rounded-2xl border border-white/25 bg-gradient-to-b from-white/15 to-white/5 px-5 font-display text-4xl font-semibold text-forest-text shadow-[0_8px_0_#040202,0_14px_30px_rgba(0,0,0,0.4)] transition group-hover:translate-y-1 group-hover:shadow-[0_4px_0_#040202,0_8px_20px_rgba(0,0,0,0.4)] group-active:translate-y-2 group-active:shadow-none"
           >
             {k}
           </span>
@@ -95,7 +95,7 @@ function BilingualStop() {
             onClick={() => setLang(l)}
             className={`rounded-full px-6 py-2.5 text-sm font-semibold transition ${
               lang === l
-                ? 'bg-forest-muted text-forest-bg'
+                ? 'bg-forest-warm text-black'
                 : 'text-forest-text hover:text-forest-warm'
             }`}
           >
@@ -109,7 +109,7 @@ function BilingualStop() {
             key={l}
             className={`rounded-2xl border p-5 transition ${
               lang === l
-                ? 'border-forest-muted bg-[#cdb98f14]'
+                ? 'border-forest-muted bg-[#e0b9a014]'
                 : 'border-white/10 opacity-60'
             }`}
           >
@@ -288,7 +288,7 @@ export default function Adventure() {
                 onClick={() => goTo(i)}
                 className={`group flex items-center gap-2.5 rounded-full py-2 pl-2 pr-4 text-sm transition ${
                   active
-                    ? 'bg-forest-muted text-forest-bg'
+                    ? 'bg-forest-warm text-black'
                     : 'glass text-forest-text hover:bg-[var(--glass-strong)]'
                 }`}
               >
@@ -297,7 +297,7 @@ export default function Adventure() {
                     active
                       ? 'bg-forest-bg text-forest-warm'
                       : seen
-                        ? 'bg-forest-deep text-forest-warm'
+                        ? 'bg-forest-deep text-white'
                         : 'bg-white/10'
                   }`}
                 >
@@ -359,7 +359,7 @@ export default function Adventure() {
       </div>
 
       {done && (
-        <div className="page-enter relative mt-10 overflow-hidden rounded-3xl border border-forest-warm/40 bg-[#f5b83d10] px-6 py-8 text-center md:px-12">
+        <div className="page-enter relative mt-10 overflow-hidden rounded-3xl border border-forest-warm/40 bg-[#ffb00010] px-6 py-8 text-center md:px-12">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -left-10 -top-10 h-40 w-40 rounded-full bg-forest-warm/20 blur-3xl"

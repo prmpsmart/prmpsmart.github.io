@@ -5,13 +5,13 @@ export default {
     extend: {
       colors: {
         forest: {
-          bg: '#0e0b07',
-          elevated: '#1b140a',
-          sidebar: '#080604',
-          text: '#efe3cc',
-          muted: '#cdb98f',
-          deep: '#8a6a2f',
-          warm: '#f5b83d',
+          bg: '#070403',
+          elevated: '#1a0b05',
+          sidebar: '#040202',
+          text: '#fff1e6',
+          muted: '#e0b9a0',
+          deep: '#d9480f',
+          warm: '#ffb000',
         },
       },
       fontFamily: {

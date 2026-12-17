@@ -39,16 +39,16 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <img
           src={backgroundImage}
           alt=""
-          className="h-full w-full object-cover object-center opacity-30"
+          className="photo-ember h-full w-full object-cover object-center opacity-30"
         />
         <div className="absolute inset-0 bg-forest-bg/40" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,#8a6a2f33,transparent_60%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,#ff4d0055,transparent_55%),radial-gradient(ellipse_at_bottom_right,#ffb00033,transparent_55%)]" />
         <NetworkBackground />
         <div className="absolute inset-0 bg-gradient-to-b from-forest-bg/[0.02] via-transparent to-forest-bg/[0.04]" />
       </div>
 
       {/* Desktop sidebar */}
-      <aside className="fixed left-0 top-0 z-[1000] hidden h-[100dvh] w-[14rem] flex-col overflow-y-auto overflow-x-hidden border-r border-[#cdb98f30] bg-forest-sidebar/90 backdrop-blur-md md:flex">
+      <aside className="fixed left-0 top-0 z-[1000] hidden h-[100dvh] w-[14rem] flex-col overflow-y-auto overflow-x-hidden border-r border-[#ff4d0066] bg-gradient-to-b from-[#3a1205] via-[#140603] to-[#040202] shadow-[6px_0_50px_rgba(255,77,0,0.22)] backdrop-blur-md md:flex">
         <div className="flex min-h-full flex-col">
           <Link
             href="/"
@@ -59,7 +59,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               alt={CONFIG.profile.name}
               className="h-44 w-full object-cover"
             />
-            <span className="block bg-forest-sidebar px-4 py-3 font-display text-sm font-semibold tracking-wide text-forest-text">
+            <span className="block bg-gradient-to-r from-[#e63e00] to-[#ff9a00] px-4 py-3 font-display text-sm font-bold tracking-wide text-black">
               {CONFIG.profile.name}
             </span>
           </Link>
@@ -70,8 +70,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                   href={item.href}
                   className={`block p-4 py-6 font-display text-sm uppercase tracking-wider transition-all duration-300 ${
                     path === item.href
-                      ? 'bg-forest-deep text-forest-warm hover:bg-[#5a4520]'
-                      : 'bg-transparent text-forest-text hover:bg-forest-elevated'
+                      ? 'bg-gradient-to-r from-[#e63e00] to-[#ff8a00] font-semibold text-white shadow-[0_0_28px_rgba(255,77,0,0.45)]'
+                      : 'bg-transparent text-forest-text hover:bg-[#ff4d0022] hover:pl-6'
                   }`}
                 >
                   {t(item.label, item.labelEs)}
@@ -110,7 +110,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {/* Top bar */}
       <header className="fixed right-0 top-0 z-[60] w-full md:left-[14rem] md:w-auto">
         <nav className="relative flex w-full flex-col">
-          <div className="flex h-16 w-full items-center justify-between gap-3 border-b border-[#f5b83d33] bg-forest-bg/85 px-4 backdrop-blur-md md:justify-end">
+          <div className="flex h-16 w-full items-center justify-between gap-3 border-b border-[#ff4d0066] bg-gradient-to-r from-[#1a0803]/90 via-[#090302]/90 to-[#3a1205]/90 px-4 shadow-[0_8px_40px_rgba(255,77,0,0.2)] backdrop-blur-md md:justify-end">
             <Link
               href="/"
               className="font-display text-sm font-semibold tracking-wide text-forest-text md:hidden"
@@ -153,7 +153,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </div>
           </div>
           <div
-            className={`absolute left-0 top-16 z-20 w-full border-b border-[#f5b83d33] bg-forest-bg/95 backdrop-blur-md transition-all duration-300 md:hidden ${
+            className={`absolute left-0 top-16 z-20 w-full border-b border-[#ffb00033] bg-forest-bg/95 backdrop-blur-md transition-all duration-300 md:hidden ${
               menuOpen
                 ? 'translate-y-0 opacity-100'
                 : 'pointer-events-none -translate-y-full opacity-0'
@@ -166,8 +166,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                     href={item.href}
                     className={`block w-full px-4 py-3 font-display text-sm tracking-wider transition ${
                       path === item.href
-                        ? 'bg-forest-deep text-forest-warm'
-                        : 'text-forest-text hover:bg-[#8a6a2f99]'
+                        ? 'bg-gradient-to-r from-[#e63e00] to-[#ff8a00] font-semibold text-white'
+                        : 'text-forest-text hover:bg-[#d9480f99]'
                     }`}
                   >
                     {t(item.label, item.labelEs)}
@@ -192,7 +192,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         >
           {children}
         </main>
-        <footer className="relative z-10 border-t border-[#cdb98f30] px-5 py-6 text-center font-mono text-[11px] uppercase tracking-[0.2em] text-forest-muted/80 md:px-10">
+        <footer className="relative z-10 border-t border-[#e0b9a030] px-5 py-6 text-center font-mono text-[11px] uppercase tracking-[0.2em] text-forest-muted/80 md:px-10">
           © {new Date().getFullYear()} {CONFIG.profile.name} · @
           {CONFIG.profile.handle}
           <span className="hidden sm:inline">
@@ -219,7 +219,7 @@ export function PageHeader({
   return (
     <div className="mb-10">
       <p className="eyebrow">{eyebrow}</p>
-      <h1 className="mt-2 font-display text-4xl font-semibold text-forest-text">
+      <h1 className="text-ember mt-2 font-display text-4xl font-bold">
         {title}
       </h1>
       {children && (
@@ -250,7 +250,7 @@ export function FilterChips<T extends string>({
           onClick={() => onChange(o)}
           className={`rounded-full px-4 py-2 text-sm font-medium transition ${
             value === o
-              ? 'bg-forest-muted text-forest-bg'
+              ? 'bg-forest-warm text-black'
               : 'glass text-forest-text hover:bg-[var(--glass-strong)]'
           }`}
         >

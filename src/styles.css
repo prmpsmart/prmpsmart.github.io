@@ -3,16 +3,16 @@
 @tailwind utilities;
 
 :root {
-  --bg: #0e0b07;
-  --bg-elevated: #1b140a;
-  --bg-sidebar: #080604;
-  --text: #efe3cc;
-  --text-muted: #cdb98f;
-  --accent: #cdb98f;
-  --accent-warm: #f5b83d;
-  --accent-deep: #8a6a2f;
-  --glass-strong: hsla(40, 40%, 70%, 0.16);
-  --glass-border: hsla(42, 50%, 80%, 0.22);
+  --bg: #070403;
+  --bg-elevated: #1a0b05;
+  --bg-sidebar: #040202;
+  --text: #fff1e6;
+  --text-muted: #e0b9a0;
+  --accent: #e0b9a0;
+  --accent-warm: #ffb000;
+  --accent-deep: #d9480f;
+  --glass-strong: hsla(18, 80%, 60%, 0.18);
+  --glass-border: hsla(20, 90%, 60%, 0.28);
 }
 
 html {
@@ -41,13 +41,14 @@ body {
 
 @layer components {
   .glass {
-    background: hsla(38, 30%, 50%, 0.16);
+    background: hsla(15, 60%, 45%, 0.14);
     backdrop-filter: blur(36px) saturate(180%);
     -webkit-backdrop-filter: blur(24px) saturate(160%);
     border: 1px solid hsla(0, 0%, 100%, 0.22);
     box-shadow:
       inset 0 1px 0 hsla(0, 0%, 100%, 0.18),
-      0 12px 40px rgba(0, 0, 0, 0.2);
+      0 12px 40px rgba(0, 0, 0, 0.35),
+      0 0 36px rgba(255, 77, 0, 0.1);
   }
 
   .eyebrow {
@@ -55,15 +56,27 @@ body {
   }
 
   .btn-primary {
-    @apply inline-flex items-center gap-2 rounded-full bg-forest-muted px-7 py-3.5 text-sm font-semibold tracking-wide text-black transition hover:bg-forest-text;
+    @apply inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#ff4d00] to-[#ffb000] px-7 py-3.5 text-sm font-bold tracking-wide text-black shadow-[0_0_30px_rgba(255,77,0,0.4)] transition hover:brightness-110;
+  }
+
+  /* Recolours the photo (its green foliage) into the ember palette. */
+  .photo-ember {
+    filter: sepia(1) saturate(2.4) hue-rotate(-14deg) brightness(0.85);
+  }
+
+  .text-ember {
+    background: linear-gradient(90deg, #ff4d00, #ffb000);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
   }
 
   .btn-outline {
-    @apply inline-flex items-center gap-2 rounded-full border-2 border-forest-muted px-7 py-3.5 text-sm font-semibold tracking-wide text-forest-text transition hover:bg-[#cdb98f20];
+    @apply inline-flex items-center gap-2 rounded-full border-2 border-forest-muted px-7 py-3.5 text-sm font-semibold tracking-wide text-forest-text transition hover:bg-[#e0b9a020];
   }
 
   .chip {
-    @apply inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-4 py-2.5 text-sm text-amber-50 backdrop-blur-md transition hover:border-white/40 hover:bg-white/10;
+    @apply inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-4 py-2.5 text-sm text-orange-50 backdrop-blur-md transition hover:border-white/40 hover:bg-white/10;
   }
 }
 
@@ -182,7 +195,7 @@ body {
 }
 
 .kbd {
-  @apply inline-flex min-w-[1.6rem] items-center justify-center rounded-md border border-[#cdb98f40] bg-black/30 px-1.5 py-0.5 font-mono text-[11px] text-forest-text;
+  @apply inline-flex min-w-[1.6rem] items-center justify-center rounded-md border border-[#e0b9a040] bg-black/30 px-1.5 py-0.5 font-mono text-[11px] text-forest-text;
 }
 
 .dash-flow {

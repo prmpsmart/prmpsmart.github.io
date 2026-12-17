@@ -157,7 +157,7 @@ export default function CommandPalette() {
       aria-modal="true"
       aria-label={t('Command menu', 'Menú de comandos')}
     >
-      <div className="page-enter w-full max-w-xl overflow-hidden rounded-2xl border border-white/20 bg-[#0e0b07]/95 shadow-[0_30px_90px_rgba(0,0,0,0.6)] backdrop-blur-xl">
+      <div className="page-enter w-full max-w-xl overflow-hidden rounded-2xl border border-white/20 bg-[#070403]/95 shadow-[0_30px_90px_rgba(0,0,0,0.6)] backdrop-blur-xl">
         <div className="flex items-center gap-3 border-b border-white/10 px-4">
           <FiSearch className="text-forest-muted" />
           <input
@@ -205,7 +205,7 @@ export default function CommandPalette() {
                   onClick={a.run}
                   className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm transition ${
                     i === index
-                      ? 'bg-forest-deep text-forest-warm'
+                      ? 'bg-forest-deep text-white'
                       : 'text-forest-text'
                   }`}
                 >
