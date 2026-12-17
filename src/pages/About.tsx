@@ -69,7 +69,7 @@ export default function About() {
           <img
             src={photo}
             alt={profile.name}
-            className="photo-ember h-72 w-full object-cover md:h-[28rem]"
+            className="h-72 w-full object-cover md:h-[28rem]"
           />
         </div>
       </div>
