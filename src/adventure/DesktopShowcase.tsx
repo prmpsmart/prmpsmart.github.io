@@ -79,7 +79,7 @@ export default function DesktopShowcase() {
     const app = apps[i];
     const w = wins[i];
     return (
-      <div className="flex h-full flex-col overflow-hidden rounded-xl border border-white/20 bg-[#101c14]/95 shadow-[0_24px_60px_rgba(0,0,0,0.5)] backdrop-blur-md">
+      <div className="flex h-full flex-col overflow-hidden rounded-xl border border-white/20 bg-[#120d07]/95 shadow-[0_24px_60px_rgba(0,0,0,0.5)] backdrop-blur-md">
         <div
           onPointerDown={draggable ? (e) => onDown(i, e) : undefined}
           onPointerMove={draggable ? onMove : undefined}
@@ -156,7 +156,7 @@ export default function DesktopShowcase() {
     <div ref={outer}>
       <div
         ref={area}
-        className="relative h-[560px] overflow-hidden rounded-2xl border border-white/15 bg-[radial-gradient(ellipse_at_30%_20%,#2a4a35,#0b170f_70%)]"
+        className="relative h-[560px] overflow-hidden rounded-2xl border border-white/15 bg-[radial-gradient(ellipse_at_30%_20%,#3d2b0f,#0b170f_70%)]"
       >
         <p className="pointer-events-none absolute right-5 top-4 font-mono text-[10px] uppercase tracking-[0.25em] text-forest-muted/50">
           {t(

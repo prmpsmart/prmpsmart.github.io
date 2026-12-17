@@ -19,7 +19,7 @@ export default function CaseStudies() {
             onClick={() => setActive(i)}
             className={`shrink-0 rounded-xl border px-4 py-3 text-left transition ${
               i === active
-                ? 'border-forest-muted bg-[#B6C7AA18]'
+                ? 'border-forest-muted bg-[#cdb98f18]'
                 : 'border-white/10 hover:border-white/25'
             }`}
           >
@@ -35,7 +35,7 @@ export default function CaseStudies() {
 
       <article
         key={s.title}
-        className="page-enter rounded-2xl border border-white/10 bg-[#14281c]/70 p-6 backdrop-blur-sm md:p-8"
+        className="page-enter rounded-2xl border border-white/10 bg-[#1a1409]/70 p-6 backdrop-blur-sm md:p-8"
       >
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
@@ -94,7 +94,7 @@ export default function CaseStudies() {
           {s.stack.map((x) => (
             <span
               key={x}
-              className="rounded-full border border-[#B6C7AA40] px-2.5 py-0.5 text-[11px] text-forest-muted"
+              className="rounded-full border border-[#cdb98f40] px-2.5 py-0.5 text-[11px] text-forest-muted"
             >
               {x}
             </span>

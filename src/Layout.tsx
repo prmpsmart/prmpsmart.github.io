@@ -42,13 +42,13 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           className="h-full w-full object-cover object-center opacity-30"
         />
         <div className="absolute inset-0 bg-forest-bg/40" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,#69847433,transparent_60%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,#8a6a2f33,transparent_60%)]" />
         <NetworkBackground />
         <div className="absolute inset-0 bg-gradient-to-b from-forest-bg/[0.02] via-transparent to-forest-bg/[0.04]" />
       </div>
 
       {/* Desktop sidebar */}
-      <aside className="fixed left-0 top-0 z-[1000] hidden h-[100dvh] w-[14rem] flex-col overflow-y-auto overflow-x-hidden border-r border-[#B6C7AA30] bg-forest-sidebar/90 backdrop-blur-md md:flex">
+      <aside className="fixed left-0 top-0 z-[1000] hidden h-[100dvh] w-[14rem] flex-col overflow-y-auto overflow-x-hidden border-r border-[#cdb98f30] bg-forest-sidebar/90 backdrop-blur-md md:flex">
         <div className="flex min-h-full flex-col">
           <Link
             href="/"
@@ -70,7 +70,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                   href={item.href}
                   className={`block p-4 py-6 font-display text-sm uppercase tracking-wider transition-all duration-300 ${
                     path === item.href
-                      ? 'bg-forest-deep text-forest-warm hover:bg-[#405247]'
+                      ? 'bg-forest-deep text-forest-warm hover:bg-[#5a4520]'
                       : 'bg-transparent text-forest-text hover:bg-forest-elevated'
                   }`}
                 >
@@ -110,7 +110,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       {/* Top bar */}
       <header className="fixed right-0 top-0 z-[60] w-full md:left-[14rem] md:w-auto">
         <nav className="relative flex w-full flex-col">
-          <div className="flex h-16 w-full items-center justify-between gap-3 border-b border-[#F6E6CB33] bg-forest-bg/85 px-4 backdrop-blur-md md:justify-end">
+          <div className="flex h-16 w-full items-center justify-between gap-3 border-b border-[#f5b83d33] bg-forest-bg/85 px-4 backdrop-blur-md md:justify-end">
             <Link
               href="/"
               className="font-display text-sm font-semibold tracking-wide text-forest-text md:hidden"
@@ -153,7 +153,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </div>
           </div>
           <div
-            className={`absolute left-0 top-16 z-20 w-full border-b border-[#F6E6CB33] bg-forest-bg/95 backdrop-blur-md transition-all duration-300 md:hidden ${
+            className={`absolute left-0 top-16 z-20 w-full border-b border-[#f5b83d33] bg-forest-bg/95 backdrop-blur-md transition-all duration-300 md:hidden ${
               menuOpen
                 ? 'translate-y-0 opacity-100'
                 : 'pointer-events-none -translate-y-full opacity-0'
@@ -167,7 +167,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                     className={`block w-full px-4 py-3 font-display text-sm tracking-wider transition ${
                       path === item.href
                         ? 'bg-forest-deep text-forest-warm'
-                        : 'text-forest-text hover:bg-[#69847499]'
+                        : 'text-forest-text hover:bg-[#8a6a2f99]'
                     }`}
                   >
                     {t(item.label, item.labelEs)}
@@ -192,7 +192,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         >
           {children}
         </main>
-        <footer className="relative z-10 border-t border-[#B6C7AA30] px-5 py-6 text-center font-mono text-[11px] uppercase tracking-[0.2em] text-forest-muted/80 md:px-10">
+        <footer className="relative z-10 border-t border-[#cdb98f30] px-5 py-6 text-center font-mono text-[11px] uppercase tracking-[0.2em] text-forest-muted/80 md:px-10">
           © {new Date().getFullYear()} {CONFIG.profile.name} · @
           {CONFIG.profile.handle}
           <span className="hidden sm:inline">

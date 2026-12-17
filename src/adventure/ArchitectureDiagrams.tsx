@@ -325,7 +325,7 @@ export default function ArchitectureDiagrams() {
       </p>
 
       <div className="grid gap-5 xl:grid-cols-[1fr_280px]">
-        <div className="overflow-x-auto rounded-2xl border border-white/15 bg-[#0b170f]/80 p-2">
+        <div className="overflow-x-auto rounded-2xl border border-white/15 bg-[#080604]/80 p-2">
           <svg
             key={system.name}
             viewBox="0 0 840 400"
@@ -343,7 +343,7 @@ export default function ArchitectureDiagrams() {
                 <path
                   d="M24 0H0V24"
                   fill="none"
-                  stroke="#B6C7AA"
+                  stroke="#cdb98f"
                   strokeOpacity="0.06"
                 />
               </pattern>
@@ -358,7 +358,7 @@ export default function ArchitectureDiagrams() {
                   <path
                     d={d}
                     fill="none"
-                    stroke={lit ? '#F6E6CB' : '#B6C7AA'}
+                    stroke={lit ? '#f5b83d' : '#cdb98f'}
                     strokeOpacity={lit ? 0.7 : 0.25}
                     strokeWidth={lit ? 1.6 : 1.2}
                     strokeDasharray="4 6"
@@ -371,7 +371,7 @@ export default function ArchitectureDiagrams() {
                       height="7"
                       x="-3.5"
                       y="-3.5"
-                      fill="#F6E6CB"
+                      fill="#f5b83d"
                     >
                       <animateMotion
                         dur="2.6s"
@@ -403,15 +403,15 @@ export default function ArchitectureDiagrams() {
                     width={W}
                     height={H}
                     rx="12"
-                    fill={active ? '#698474' : '#163020'}
-                    stroke={active ? '#F6E6CB' : '#B6C7AA'}
+                    fill={active ? '#8a6a2f' : '#1b140a'}
+                    stroke={active ? '#f5b83d' : '#cdb98f'}
                     strokeOpacity={active ? 0.9 : 0.35}
                   />
                   <text
                     x={W / 2}
                     y="22"
                     textAnchor="middle"
-                    fill="#D2E3C8"
+                    fill="#efe3cc"
                     fontSize="14"
                     fontFamily="Montserrat"
                     fontWeight="600"
@@ -422,7 +422,7 @@ export default function ArchitectureDiagrams() {
                     x={W / 2}
                     y="39"
                     textAnchor="middle"
-                    fill={active ? '#F6E6CB' : '#B6C7AA'}
+                    fill={active ? '#f5b83d' : '#cdb98f'}
                     fontSize="10"
                     fontFamily="JetBrains Mono"
                   >

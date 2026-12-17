@@ -157,7 +157,7 @@ export default function CommandPalette() {
       aria-modal="true"
       aria-label={t('Command menu', 'Menú de comandos')}
     >
-      <div className="page-enter w-full max-w-xl overflow-hidden rounded-2xl border border-white/20 bg-[#0f1f14]/95 shadow-[0_30px_90px_rgba(0,0,0,0.6)] backdrop-blur-xl">
+      <div className="page-enter w-full max-w-xl overflow-hidden rounded-2xl border border-white/20 bg-[#0e0b07]/95 shadow-[0_30px_90px_rgba(0,0,0,0.6)] backdrop-blur-xl">
         <div className="flex items-center gap-3 border-b border-white/10 px-4">
           <FiSearch className="text-forest-muted" />
           <input

@@ -274,7 +274,7 @@ export default function Terminal() {
     <div className="space-y-3">
       <div
         onClick={() => inputRef.current?.focus()}
-        className="overflow-hidden rounded-2xl border border-white/15 bg-[#07100a]/95 shadow-[0_24px_60px_rgba(0,0,0,0.45)]"
+        className="overflow-hidden rounded-2xl border border-white/15 bg-[#060403]/95 shadow-[0_24px_60px_rgba(0,0,0,0.45)]"
       >
         <div className="flex items-center gap-2 border-b border-white/10 bg-white/5 px-4 py-2.5">
           <span className="h-3 w-3 rounded-full bg-[#ff5f57]" />
@@ -302,13 +302,13 @@ export default function Terminal() {
               }`}
             >
               {l.kind === 'in' && (
-                <span className="text-[#7fd18b]">{prompt} </span>
+                <span className="text-[#f5b83d]">{prompt} </span>
               )}
               {l.text}
             </div>
           ))}
           <div className="flex items-center">
-            <span className="shrink-0 text-[#7fd18b]">{prompt}&nbsp;</span>
+            <span className="shrink-0 text-[#f5b83d]">{prompt}&nbsp;</span>
             <input
               ref={inputRef}
               value={input}

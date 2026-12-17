@@ -3,16 +3,16 @@
 @tailwind utilities;
 
 :root {
-  --bg: #0f1f14;
-  --bg-elevated: #163020;
-  --bg-sidebar: #0b170f;
-  --text: #d2e3c8;
-  --text-muted: #b6c7aa;
-  --accent: #b6c7aa;
-  --accent-warm: #f6e6cb;
-  --accent-deep: #698474;
-  --glass-strong: hsla(95, 21%, 72%, 0.16);
-  --glass-border: hsla(98, 33%, 84%, 0.22);
+  --bg: #0e0b07;
+  --bg-elevated: #1b140a;
+  --bg-sidebar: #080604;
+  --text: #efe3cc;
+  --text-muted: #cdb98f;
+  --accent: #cdb98f;
+  --accent-warm: #f5b83d;
+  --accent-deep: #8a6a2f;
+  --glass-strong: hsla(40, 40%, 70%, 0.16);
+  --glass-border: hsla(42, 50%, 80%, 0.22);
 }
 
 html {
@@ -41,7 +41,7 @@ body {
 
 @layer components {
   .glass {
-    background: hsla(99, 12%, 54%, 0.3);
+    background: hsla(38, 30%, 50%, 0.16);
     backdrop-filter: blur(36px) saturate(180%);
     -webkit-backdrop-filter: blur(24px) saturate(160%);
     border: 1px solid hsla(0, 0%, 100%, 0.22);
@@ -59,11 +59,11 @@ body {
   }
 
   .btn-outline {
-    @apply inline-flex items-center gap-2 rounded-full border-2 border-forest-muted px-7 py-3.5 text-sm font-semibold tracking-wide text-forest-text transition hover:bg-[#B6C7AA20];
+    @apply inline-flex items-center gap-2 rounded-full border-2 border-forest-muted px-7 py-3.5 text-sm font-semibold tracking-wide text-forest-text transition hover:bg-[#cdb98f20];
   }
 
   .chip {
-    @apply inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-4 py-2.5 text-sm text-emerald-50 backdrop-blur-md transition hover:border-white/40 hover:bg-white/10;
+    @apply inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-4 py-2.5 text-sm text-amber-50 backdrop-blur-md transition hover:border-white/40 hover:bg-white/10;
   }
 }
 
@@ -182,7 +182,7 @@ body {
 }
 
 .kbd {
-  @apply inline-flex min-w-[1.6rem] items-center justify-center rounded-md border border-[#B6C7AA40] bg-black/30 px-1.5 py-0.5 font-mono text-[11px] text-forest-text;
+  @apply inline-flex min-w-[1.6rem] items-center justify-center rounded-md border border-[#cdb98f40] bg-black/30 px-1.5 py-0.5 font-mono text-[11px] text-forest-text;
 }
 
 .dash-flow {

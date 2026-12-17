@@ -72,7 +72,7 @@ export default function ProjectCard({
             {project.tags.map((t) => (
               <span
                 key={t}
-                className="rounded-full border border-[#B6C7AA40] px-2 py-0.5 text-[10px] text-forest-muted"
+                className="rounded-full border border-[#cdb98f40] px-2 py-0.5 text-[10px] text-forest-muted"
               >
                 {t}
               </span>

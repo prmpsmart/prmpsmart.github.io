@@ -37,7 +37,7 @@ function ShortcutsStop() {
         {[isMac ? '⌘' : 'Ctrl', 'K'].map((k) => (
           <span
             key={k}
-            className="flex h-24 min-w-24 items-center justify-center rounded-2xl border border-white/25 bg-gradient-to-b from-white/15 to-white/5 px-5 font-display text-4xl font-semibold text-forest-text shadow-[0_8px_0_#0b170f,0_14px_30px_rgba(0,0,0,0.4)] transition group-hover:translate-y-1 group-hover:shadow-[0_4px_0_#0b170f,0_8px_20px_rgba(0,0,0,0.4)] group-active:translate-y-2 group-active:shadow-none"
+            className="flex h-24 min-w-24 items-center justify-center rounded-2xl border border-white/25 bg-gradient-to-b from-white/15 to-white/5 px-5 font-display text-4xl font-semibold text-forest-text shadow-[0_8px_0_#080604,0_14px_30px_rgba(0,0,0,0.4)] transition group-hover:translate-y-1 group-hover:shadow-[0_4px_0_#080604,0_8px_20px_rgba(0,0,0,0.4)] group-active:translate-y-2 group-active:shadow-none"
           >
             {k}
           </span>
@@ -109,7 +109,7 @@ function BilingualStop() {
             key={l}
             className={`rounded-2xl border p-5 transition ${
               lang === l
-                ? 'border-forest-muted bg-[#B6C7AA14]'
+                ? 'border-forest-muted bg-[#cdb98f14]'
                 : 'border-white/10 opacity-60'
             }`}
           >
@@ -359,7 +359,7 @@ export default function Adventure() {
       </div>
 
       {done && (
-        <div className="page-enter relative mt-10 overflow-hidden rounded-3xl border border-forest-warm/40 bg-[#F6E6CB10] px-6 py-8 text-center md:px-12">
+        <div className="page-enter relative mt-10 overflow-hidden rounded-3xl border border-forest-warm/40 bg-[#f5b83d10] px-6 py-8 text-center md:px-12">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -left-10 -top-10 h-40 w-40 rounded-full bg-forest-warm/20 blur-3xl"
