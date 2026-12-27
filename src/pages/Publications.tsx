@@ -14,7 +14,7 @@ export default function Publications() {
       ref={ref}
       className="relative w-full max-w-full overflow-x-hidden px-4 pb-20 pt-4 md:px-10"
     >
-      <section className="relative mb-12 overflow-hidden rounded-3xl border border-orange-500/20">
+      <section className="relative mb-12 overflow-hidden rounded-3xl border border-forest-warm/20">
         <div className="absolute inset-0">
           <img
             src={photo}
@@ -26,14 +26,14 @@ export default function Publications() {
         </div>
         <div className="relative grid gap-10 p-4 md:grid-cols-[1.2fr_0.8fr] md:p-6 lg:p-8">
           <div>
-            <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.22em] text-orange-200/70">
+            <p className="mb-3 font-mono text-[11px] uppercase tracking-[0.22em] text-forest-muted/70">
               {profile.name} ·{' '}
               {t('Research · Writing', 'Investigación · Escritura')}
             </p>
-            <h1 className="font-display text-4xl font-semibold leading-[1.05] tracking-tight text-orange-50 md:text-5xl lg:text-6xl">
+            <h1 className="font-display text-4xl font-semibold leading-[1.05] tracking-tight text-forest-warm md:text-5xl lg:text-6xl">
               {t('Publications by', 'Publicaciones de')} {profile.name}.
             </h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-orange-100/75 md:text-lg">
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-forest-text/75 md:text-lg">
               {t(
                 'Research and writing from engineering school and beyond: applied machine learning meets real-world engineering problems.',
                 'Investigación y escritura desde la escuela de ingeniería y más allá: aprendizaje automático aplicado a problemas reales de ingeniería.',
@@ -42,7 +42,7 @@ export default function Publications() {
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 href="/contact"
-                className="rounded-full bg-gradient-to-r from-[#ff4d00] to-[#ffb000] px-5 py-2.5 text-sm font-bold text-black transition hover:brightness-110"
+                className="rounded-full bg-gradient-to-r from-[#917034] to-[#D6AF53] px-5 py-2.5 text-sm font-bold text-black transition hover:brightness-110"
               >
                 {t('Work with me', 'Trabaja conmigo')}
               </Link>
@@ -59,10 +59,10 @@ export default function Publications() {
                 className="h-16 w-16 rounded-2xl border border-white/20 object-cover"
               />
               <div>
-                <p className="font-display text-lg font-semibold text-orange-50">
+                <p className="font-display text-lg font-semibold text-forest-warm">
                   {profile.name}
                 </p>
-                <p className="text-sm text-orange-100/65">
+                <p className="text-sm text-forest-text/65">
                   @{profile.handle} ·{' '}
                   {t('Software Engineer', 'Ingeniero de Software')}
                 </p>
@@ -75,8 +75,8 @@ export default function Publications() {
                 [CONFIG.certifications.length, t('Awards', 'Premios')],
               ].map(([n, l]) => (
                 <div key={l}>
-                  <p className="font-display text-2xl text-orange-50">{n}</p>
-                  <p className="font-mono text-[10px] uppercase tracking-wider text-orange-200/50">
+                  <p className="font-display text-2xl text-forest-warm">{n}</p>
+                  <p className="font-mono text-[10px] uppercase tracking-wider text-forest-muted/50">
                     {l}
                   </p>
                 </div>
@@ -86,7 +86,7 @@ export default function Publications() {
               href={social.github}
               target="_blank"
               rel="noreferrer"
-              className="mt-4 text-sm text-orange-100/70 hover:text-orange-50"
+              className="mt-4 text-sm text-forest-text/70 hover:text-forest-warm"
             >
               {t('More on GitHub →', 'Más en GitHub →')}
             </a>
@@ -106,16 +106,16 @@ export default function Publications() {
             <div className="flex items-start justify-between gap-4">
               <div className="flex items-start gap-3">
                 <FiBookOpen className="mt-1 shrink-0 text-forest-warm" />
-                <h2 className="font-display text-xl font-semibold text-orange-50">
+                <h2 className="font-display text-xl font-semibold text-forest-warm">
                   {p.title}
                 </h2>
               </div>
               <FiArrowUpRight className="shrink-0 text-forest-muted transition group-hover:text-forest-warm" />
             </div>
-            <p className="mt-2 font-mono text-[11px] uppercase tracking-wider text-orange-200/55">
+            <p className="mt-2 font-mono text-[11px] uppercase tracking-wider text-forest-muted/55">
               {p.authors}
             </p>
-            <p className="mt-3 text-sm leading-relaxed text-orange-100/70">
+            <p className="mt-3 text-sm leading-relaxed text-forest-text/70">
               {p.description}
             </p>
           </a>

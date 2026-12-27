@@ -19,7 +19,7 @@ export default function CaseStudies() {
             onClick={() => setActive(i)}
             className={`shrink-0 rounded-xl border px-4 py-3 text-left transition ${
               i === active
-                ? 'border-forest-muted bg-[#e0b9a018]'
+                ? 'border-forest-muted bg-[#C9B49A18]'
                 : 'border-white/10 hover:border-white/25'
             }`}
           >
@@ -94,7 +94,7 @@ export default function CaseStudies() {
           {s.stack.map((x) => (
             <span
               key={x}
-              className="rounded-full border border-[#e0b9a040] px-2.5 py-0.5 text-[11px] text-forest-muted"
+              className="rounded-full border border-[#C9B49A40] px-2.5 py-0.5 text-[11px] text-forest-muted"
             >
               {x}
             </span>

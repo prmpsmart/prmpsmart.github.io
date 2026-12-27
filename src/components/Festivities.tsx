@@ -11,7 +11,7 @@ const GLYPHS: Partial<Record<Particles, string[]>> = {
   halloween: ['🎃', '🦇', '👻'],
   crescents: ['🌙', '✨', '⭐'],
 };
-const COLORS = ['#ff4d00', '#ffb000', '#fff1e6', '#22c55e', '#38bdf8'];
+const COLORS = ['#917034', '#D6AF53', '#F3E8D8', '#22c55e', '#38bdf8'];
 
 /** What streaks across the screen every few seconds. */
 const FLYERS: Record<string, string> = {
@@ -272,7 +272,7 @@ export default function Festivities() {
       </div>
       <div
         role="status"
-        className="festive-ribbon relative z-10 flex items-center gap-3 border-y border-[#ffb000] px-4 py-4 shadow-[0_0_35px_rgba(255,128,0,0.6)]"
+        className="festive-ribbon relative z-10 flex items-center gap-3 border-y border-[#D6AF53] px-4 py-4 shadow-[0_0_35px_rgba(214,175,83,0.6)]"
       >
         <span aria-hidden="true" className="float text-3xl">
           {HOLIDAY.emoji}

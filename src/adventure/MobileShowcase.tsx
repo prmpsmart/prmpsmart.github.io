@@ -103,7 +103,7 @@ export default function MobileShowcase() {
             {app.stack.map((s) => (
               <span
                 key={s}
-                className="rounded-full border border-[#e0b9a040] px-2.5 py-0.5 text-[11px] text-forest-muted"
+                className="rounded-full border border-[#C9B49A40] px-2.5 py-0.5 text-[11px] text-forest-muted"
               >
                 {s}
               </span>

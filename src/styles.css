@@ -3,16 +3,16 @@
 @tailwind utilities;
 
 :root {
-  --bg: #070403;
-  --bg-elevated: #1a0b05;
-  --bg-sidebar: #040202;
-  --text: #fff1e6;
-  --text-muted: #e0b9a0;
-  --accent: #e0b9a0;
-  --accent-warm: #ffb000;
-  --accent-deep: #d9480f;
-  --glass-strong: hsla(18, 80%, 60%, 0.18);
-  --glass-border: hsla(20, 90%, 60%, 0.28);
+  --bg: #0E1319;
+  --bg-elevated: #1B140B;
+  --bg-sidebar: #0A0806;
+  --text: #F3E8D8;
+  --text-muted: #C9B49A;
+  --accent: #C9B49A;
+  --accent-warm: #D6AF53;
+  --accent-deep: #917034;
+  --glass-strong: hsla(38, 60%, 60%, 0.18);
+  --glass-border: hsla(40, 90%, 60%, 0.28);
 }
 
 html {
@@ -59,13 +59,13 @@ body {
     @apply inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#ff4d00] to-[#ffb000] px-7 py-3.5 text-sm font-bold tracking-wide text-black shadow-[0_0_30px_rgba(255,77,0,0.4)] transition hover:brightness-110;
   }
 
-  /* Recolours the photo (its green foliage) into the ember palette. */
+  /* Recolours the photo into the gold/olive palette from the logo. */
   .photo-ember {
-    filter: sepia(1) saturate(2.4) hue-rotate(-14deg) brightness(0.85);
+    filter: sepia(1) saturate(2.2) hue-rotate(20deg) brightness(0.9);
   }
 
   .text-ember {
-    background: linear-gradient(90deg, #ff4d00, #ffb000);
+    background: linear-gradient(90deg, #D6AF53, #917034);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;

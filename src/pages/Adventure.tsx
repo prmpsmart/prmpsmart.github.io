@@ -109,7 +109,7 @@ function BilingualStop() {
             key={l}
             className={`rounded-2xl border p-5 transition ${
               lang === l
-                ? 'border-forest-muted bg-[#e0b9a014]'
+                ? 'border-forest-muted bg-[#C9B49A14]'
                 : 'border-white/10 opacity-60'
             }`}
           >
@@ -359,7 +359,7 @@ export default function Adventure() {
       </div>
 
       {done && (
-        <div className="page-enter relative mt-10 overflow-hidden rounded-3xl border border-forest-warm/40 bg-[#ffb00010] px-6 py-8 text-center md:px-12">
+        <div className="page-enter relative mt-10 overflow-hidden rounded-3xl border border-forest-warm/40 bg-[#D6AF5310] px-6 py-8 text-center md:px-12">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute -left-10 -top-10 h-40 w-40 rounded-full bg-forest-warm/20 blur-3xl"

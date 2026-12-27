@@ -227,7 +227,7 @@ export default function Home() {
       </section>
 
       {/* Skills marquee */}
-      <div className="reveal relative z-10 w-full max-w-full overflow-hidden border-y border-[#e0b9a030] bg-forest-bg/45 py-4 backdrop-blur-[2px]">
+      <div className="reveal relative z-10 w-full max-w-full overflow-hidden border-y border-[#C9B49A30] bg-forest-bg/45 py-4 backdrop-blur-[2px]">
         <div className="marquee flex w-max items-center gap-6 whitespace-nowrap">
           {[...skills, ...skills].map((s, i) => (
             <a
@@ -330,7 +330,7 @@ export default function Home() {
       </section>
 
       {/* CTA */}
-      <div className="reveal relative z-10 mx-5 mb-16 overflow-hidden rounded-3xl border border-[#e0b9a035] bg-[#e0b9a012] px-6 py-10 backdrop-blur-sm md:mx-10 md:px-12">
+      <div className="reveal relative z-10 mx-5 mb-16 overflow-hidden rounded-3xl border border-[#C9B49A35] bg-[#C9B49A12] px-6 py-10 backdrop-blur-sm md:mx-10 md:px-12">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-forest-deep/30 blur-3xl"

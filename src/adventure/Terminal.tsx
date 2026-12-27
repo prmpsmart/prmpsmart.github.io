@@ -302,13 +302,13 @@ export default function Terminal() {
               }`}
             >
               {l.kind === 'in' && (
-                <span className="text-[#ffb000]">{prompt} </span>
+                <span className="text-[#D6AF53]">{prompt} </span>
               )}
               {l.text}
             </div>
           ))}
           <div className="flex items-center">
-            <span className="shrink-0 text-[#ffb000]">{prompt}&nbsp;</span>
+            <span className="shrink-0 text-[#D6AF53]">{prompt}&nbsp;</span>
             <input
               ref={inputRef}
               value={input}
