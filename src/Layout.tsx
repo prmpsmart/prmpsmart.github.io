@@ -57,7 +57,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             className="relative block shrink-0 overflow-hidden border-b border-forest-elevated"
           >
             <img
-              src="/brand.png"
+              src="/apple-touch-icon.png"
+              // src="/logo.jpeg"
               alt="prmpsmart"
               className="h-44 w-full object-cover object-center"
             />
@@ -85,26 +86,33 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               </div>
             ))}
           </nav>
-          <div className="mt-auto grid h-16 shrink-0 grid-cols-[1fr_1px_1fr] border-t border-forest-elevated">
-            <a
-              href={CONFIG.social.linkedin}
-              target="_blank"
-              rel="noreferrer"
-              aria-label="LinkedIn"
-              className="flex items-center justify-center text-forest-text transition hover:text-forest-warm"
-            >
-              <FiLinkedin size={20} />
-            </a>
-            <div className="h-full w-px bg-forest-elevated" />
-            <a
-              href={CONFIG.social.github}
-              target="_blank"
-              rel="noreferrer"
-              aria-label="GitHub"
-              className="flex items-center justify-center text-forest-text transition hover:text-forest-warm"
-            >
-              <FiGithub size={20} />
-            </a>
+          <div className="mt-auto">
+            <img
+              src="/prmpsmart.png"
+              alt="prmpsmart banner"
+              className="h-24 w-full object-contain object-center mb-0 border-t border-forest-elevated"
+            />
+            <div className="grid h-16 shrink-0 grid-cols-[1fr_1px_1fr] border-t border-forest-elevated">
+              <a
+                href={CONFIG.social.linkedin}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+                className="flex items-center justify-center text-forest-text transition hover:text-forest-warm"
+              >
+                <FiLinkedin size={20} />
+              </a>
+              <div className="h-full w-px bg-forest-elevated" />
+              <a
+                href={CONFIG.social.github}
+                target="_blank"
+                rel="noreferrer"
+                aria-label="GitHub"
+                className="flex items-center justify-center text-forest-text transition hover:text-forest-warm"
+              >
+                <FiGithub size={20} />
+              </a>
+            </div>
           </div>
         </div>
       </aside>
