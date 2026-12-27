@@ -4,7 +4,7 @@ import CONFIG from '../portfolio.config';
 import { Link } from './router';
 import { useRouter } from './router-context';
 import { NAV } from './nav';
-import { backgroundImage, photo } from './lib';
+import { backgroundImage } from './lib';
 import NetworkBackground from './components/NetworkBackground';
 import CursorGlow from './components/CursorGlow';
 import CommandPalette from './components/CommandPalette';
@@ -57,7 +57,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             className="relative block shrink-0 overflow-hidden border-b border-forest-elevated"
           >
             <img
-              src="/logo.png"
+              src="/brand.png"
               alt="prmpsmart"
               className="h-44 w-full object-cover object-center"
             />

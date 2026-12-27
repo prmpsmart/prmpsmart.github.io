@@ -37,7 +37,7 @@ function ShortcutsStop() {
         {[isMac ? '⌘' : 'Ctrl', 'K'].map((k) => (
           <span
             key={k}
-            className="flex h-24 min-w-24 items-center justify-center rounded-2xl border border-white/25 bg-gradient-to-b from-white/15 to-white/5 px-5 font-display text-4xl font-semibold text-forest-text shadow-[0_8px_0_#040202,0_14px_30px_rgba(0,0,0,0.4)] transition group-hover:translate-y-1 group-hover:shadow-[0_4px_0_#040202,0_8px_20px_rgba(0,0,0,0.4)] group-active:translate-y-2 group-active:shadow-none"
+            className="flex h-24 min-w-24 items-center justify-center rounded-2xl border border-white/25 bg-gradient-to-b from-white/15 to-white/5 px-5 font-display text-4xl font-semibold text-forest-text             shadow-[0_8px_0_#0A0806,0_14px_30px_rgba(0,0,0,0.4)] transition group-hover:translate-y-1 group-hover:shadow-[0_4px_0_#0A0806,0_8px_20px_rgba(0,0,0,0.4)] group-active:translate-y-2 group-active:shadow-none"
           >
             {k}
           </span>

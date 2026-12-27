@@ -48,7 +48,7 @@ body {
     box-shadow:
       inset 0 1px 0 hsla(0, 0%, 100%, 0.18),
       0 12px 40px rgba(0, 0, 0, 0.35),
-      0 0 36px rgba(255, 77, 0, 0.1);
+      0 0 36px rgba(145, 112, 52, 0.1);
   }
 
   .eyebrow {
@@ -56,7 +56,7 @@ body {
   }
 
   .btn-primary {
-    @apply inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#ff4d00] to-[#ffb000] px-7 py-3.5 text-sm font-bold tracking-wide text-black shadow-[0_0_30px_rgba(255,77,0,0.4)] transition hover:brightness-110;
+    @apply inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#917034] to-[#D6AF53] px-7 py-3.5 text-sm font-bold tracking-wide text-black shadow-[0_0_30px_rgba(145,112,52,0.4)] transition hover:brightness-110;
   }
 
   /* Recolours the photo into the gold/olive palette from the logo. */
@@ -72,11 +72,11 @@ body {
   }
 
   .btn-outline {
-    @apply inline-flex items-center gap-2 rounded-full border-2 border-forest-muted px-7 py-3.5 text-sm font-semibold tracking-wide text-forest-text transition hover:bg-[#e0b9a020];
+    @apply inline-flex items-center gap-2 rounded-full border-2 border-forest-muted px-7 py-3.5 text-sm font-semibold tracking-wide text-forest-text   transition hover:bg-[#C9B49A20];
   }
 
   .chip {
-    @apply inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-4 py-2.5 text-sm text-orange-50 backdrop-blur-md transition hover:border-white/40 hover:bg-white/10;
+    @apply inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-4 py-2.5   text-sm text-forest-warm backdrop-blur-md transition hover:border-white/40 hover:bg-white/10;
   }
 }
 
@@ -175,8 +175,8 @@ body {
   background: linear-gradient(
     100deg,
     #9f1d00,
-    #ff4d00,
-    #ffb000,
+    #917034,
+    #D6AF53,
     #15803d,
     #9f1d00
   );
@@ -230,7 +230,7 @@ body {
 }
 
 .kbd {
-  @apply inline-flex min-w-[1.6rem] items-center justify-center rounded-md border border-[#e0b9a040] bg-black/30 px-1.5 py-0.5 font-mono text-[11px] text-forest-text;
+  @apply inline-flex min-w-[1.6rem] items-center justify-center rounded-md   border border-[#C9B49A40] bg-black/30 px-1.5 py-0.5 font-mono text-[11px] text-forest-text;
 }
 
 .dash-flow {
