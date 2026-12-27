@@ -75,7 +75,7 @@ const CONFIG = {
       'I care about software that solves the real problem, not just the ticket; stays readable as it grows; handles edge cases and failure without drama; and performs well on every platform it targets.',
     ],
     /** Defaults to your GitHub avatar. Drop a photo in /public and set e.g. '/me.jpg'. */
-    photo: '/miracle-apata.png',
+    photo: '',
     /** Full-screen background photo behind every page. Defaults to `photo`. */
     backgroundImage: '/swag.jpeg',
     /** e.g. a Calendly link. Leave empty to show "Hire me" pointing to the contact page. */
